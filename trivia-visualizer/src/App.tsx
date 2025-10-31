@@ -1,9 +1,16 @@
-import './App.css'
+import { SpCategories } from './components/SpCategories/SpCategories';
+import { SpCategoryChart } from './components/SpCategoryChart/SpCategoryChart';
+import { SpDifficultyChart } from './components/SpDifficultyChart/SpDifficultyChart';
+import styles from './styles/App.module.css';
 
 function App() {
   return (
-    <main style={{ maxWidth: 960, margin: "0 auto", padding: "2rem" }}>
-      <h1>Open Trivia Visualizer</h1>
+    <main className={styles.spApp}>
+      <SpCategories />
+      <div className={styles.spRightPanel}>
+        <SpCategoryChart />
+        <SpDifficultyChart />
+      </div>
     </main>
   );
 }

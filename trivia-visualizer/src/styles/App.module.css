@@ -1,0 +1,15 @@
+.spApp {
+  display: flex;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: 'Inter', Arial, sans-serif;
+  color: #333333;
+}
+
+.spRightPanel {
+  display: flex;
+  flex-direction: column;
+  width: 75%;
+  gap: 10px;
+  background-color: #f5f5f5;
+}
